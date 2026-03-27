@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hussein Ali - Profile</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+            overflow: hidden;
+        }
+
+        .card {
+            text-align: center;
+            padding: 40px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            animation: fadeInScale 1s ease-out;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #4ecca3;
+            animation: slideUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin: 8px 0;
+            color: #eeeeee;
+            opacity: 0;
+        }
+
+        .university {
+            animation: slideUp 0.8s ease-out 0.3s forwards;
+        }
+
+        .subject {
+            font-weight: bold;
+            color: #fca311;
+            animation: slideUp 0.8s ease-out 0.6s forwards;
+        }
+
+        /* حركات الأنيميشن */
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* تأثير بسيط عند تمرير الماوس */
+        .card:hover {
+            border-color: #4ecca3;
+            transition: 0.4s;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Name: Hussein Ali Mahdi</h1>
+        <p class="university">University of Karbala</p>
+        <p class="subject">Subject: Computer Organization</p>
+    </div>
+
+</body>
+</html>
